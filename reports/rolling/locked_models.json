@@ -1,0 +1,56 @@
+{
+  "months": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "cutoff": "2026-09-30",
+  "winner": "original",
+  "thresholds": {
+    "original": 3.1,
+    "classifier": 0.4
+  },
+  "mean_rmse": {
+    "original": 1.14555813896283,
+    "compact": 1.1497422256243948,
+    "count": 1.1526813838419443,
+    "weighted": 1.1534471396533763
+  },
+  "params": {
+    "objective": "regression",
+    "learning_rate": 0.02,
+    "num_leaves": 31,
+    "min_child_samples": 50,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_alpha": 0.5,
+    "reg_lambda": 2.0,
+    "cat_smooth": 20.0
+  },
+  "candidates": {
+    "original": {},
+    "compact": {
+      "num_leaves": 15,
+      "learning_rate": 0.04
+    },
+    "count": {
+      "objective": "poisson",
+      "learning_rate": 0.04
+    },
+    "weighted": {
+      "learning_rate": 0.04
+    }
+  },
+  "trees": {
+    "original": 304,
+    "compact": 140,
+    "count": 180,
+    "weighted": 140,
+    "classifier": 140
+  },
+  "panel_sha256": "bb8bf9c4623ba71e1c1455093491af6bbacd8a9709496ed86c6fa05227a00dd5",
+  "code_sha256": "8768198630dd2b6c114c046673499e29a7930307b8224c0b847496e2cc9aa35e",
+  "policy": "30d, 4+ starts, mean monthly RMSE, pooled F2 with precision >=0.65, seed 42"
+}

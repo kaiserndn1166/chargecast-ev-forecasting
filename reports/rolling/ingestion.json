@@ -1,0 +1,13 @@
+{
+  "source": "https://chargeplacescotland.org/wp-content/uploads/2026/11/October-Network-Performance-Sessions_Oct-26a.xlsx",
+  "sha256": "5726bc335a806002a99931046274260b0f59a4a37efe358835b29ae01e978405",
+  "rows": 57403,
+  "missing_keys": 0,
+  "duplicates": 0,
+  "outside_month": 0,
+  "outside_cohort": 797,
+  "in_cohort": 56606,
+  "masked_starts": 4896,
+  "usable_starts": 51710,
+  "devices": 1678
+}

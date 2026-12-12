@@ -34,6 +34,7 @@ Thumbs.db
 /reports/modeling/
 /reports/sensitivity/pred_*.csv.gz
 /reports/sensitivity/tmp*/
+/reports/rolling/holdout.csv.gz
 /reports/poisson/alternative/validation_*_forecasts.csv
 /reports/poisson_validation/
 outputs/
