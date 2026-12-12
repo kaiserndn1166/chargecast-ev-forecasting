@@ -39,3 +39,6 @@ Thumbs.db
 /reports/poisson_validation/
 outputs/
 outputs_test/
+
+/dashboard/ChargeCast.html
+/dashboard/*.png
