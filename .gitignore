@@ -32,6 +32,8 @@ Thumbs.db
 
 # Regenerated diagnostics and validation trial details
 /reports/modeling/
+/reports/sensitivity/pred_*.csv.gz
+/reports/sensitivity/tmp*/
 /reports/poisson/alternative/validation_*_forecasts.csv
 /reports/poisson_validation/
 outputs/
